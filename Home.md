@@ -42,14 +42,9 @@ CCSLib is fully compatible with existing CCS scripts while removing unnecessary 
 
 ## Contributing
 
-We welcome contributions from developers and experienced CCS scripters:  
-- Fork the repository on GitHub.  
-- Submit pull requests with new features, bug fixes, or improvements.  
-- Open issues to report bugs or request features.
-
 **Head Developers:**  
 - [wxund](https://github.com/wxund)  
-- [Your GitHub Username](https://github.com/yourusername)  
+- [sainttrum](https://github.com/sainttrum)  
 
 **Original CCS Creator:** [ItziSpider](https://github.com/ItziSpider)
 
